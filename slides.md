@@ -7,6 +7,7 @@ canvasWidth: 980
 aspectRatio: 16/9
 colorSchema: dark
 mdc: true
+routerMode: hash
 transition: fade-blur
 duration: 10min
 fonts:
